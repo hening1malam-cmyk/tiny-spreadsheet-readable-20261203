@@ -1,0 +1,2 @@
+[![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)[![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/hening1malam-cmyk/tiny-spreadsheet-readable-20261203/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)[![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/hening1malam-cmyk/tiny-spreadsheet-readable-20261203/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
+Sheet
